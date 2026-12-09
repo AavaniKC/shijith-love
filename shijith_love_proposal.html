@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shijith 💗</title>
+<style>
+:root{--pink:#ff8fab;--rose:#e85d75;--cream:#fff7f2;--ink:#6d3b4b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);
+background:radial-gradient(circle at top,#fff 0,#ffe7ee 45%,#ffd8e4 100%);overflow-x:hidden}
+main{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px;position:relative}
+.card{width:min(100%,560px);text-align:center;background:#ffffffd9;border:1px solid #fff;
+border-radius:30px;padding:34px 24px 30px;box-shadow:0 18px 55px #b34e7026;position:relative;z-index:2}
+.kicker{font:600 12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#d66c86}
+h1{font-size:clamp(34px,8vw,54px);line-height:1.08;margin:13px 0;color:#bd4b6b}
+.subtitle{font:15px/1.7 Arial,sans-serif;color:#875b68;margin:0 auto 16px;max-width:390px}
+.bouquet{height:205px;display:flex;align-items:center;justify-content:center;position:relative;margin:8px auto 10px}
+.wrap{position:absolute;top:91px;width:112px;height:100px;background:linear-gradient(135deg,#f8c9d5,#e98aa6);
+clip-path:polygon(12% 0,88% 0,100% 100%,0 100%);transform:rotate(0deg);z-index:1}
+.stem{position:absolute;top:82px;width:4px;height:105px;background:#6f9b72;transform-origin:top;border-radius:8px;z-index:0}
+.flower{position:absolute;top:10px;font-size:64px;filter:drop-shadow(0 5px 4px #c15b7722);
+animation:bob 2.8s ease-in-out infinite;z-index:2}
+.f1{left:calc(50% - 92px);transform:rotate(-18deg);animation-delay:-.4s}
+.f2{left:calc(50% - 35px);top:0;font-size:76px;animation-delay:-1.2s}
+.f3{left:calc(50% + 28px);transform:rotate(16deg);animation-delay:-.8s}
+.ribbon{position:absolute;top:144px;left:50%;transform:translateX(-50%);font-size:35px;z-index:3}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.message{font-size:20px;line-height:1.65;margin:16px auto;max-width:440px}
+.name{color:#c34e70;font-weight:bold}
+.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:23px 0 12px}
+button{border:0;border-radius:999px;padding:14px 23px;font:600 14px Arial,sans-serif;cursor:pointer;transition:.2s}
+.yes{background:#d95779;color:white;box-shadow:0 8px 18px #d9577940}
+.yes:hover{transform:translateY(-3px) scale(1.03)}
+.later{background:#fff0f4;color:#a34f67;border:1px solid #f5c6d3}
+.small{font:12px Arial,sans-serif;color:#ad7b89;margin-top:15px}
+#answer{display:none;margin:20px auto 0;padding:17px;border-radius:18px;background:#fff0f4;
+font-size:19px;line-height:1.5;color:#b44467;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+.petal{position:fixed;top:-30px;z-index:1;pointer-events:none;animation:fall linear infinite;opacity:.75}
+@keyframes fall{to{transform:translateY(110vh) rotate(420deg)}}
+.heart{color:#e65b7a}
+</style>
+</head>
+<body>
+<main>
+<section class="card">
+  <div class="kicker">a little surprise, just for you</div>
+  <h1>For my favourite person <span class="heart">♡</span></h1>
+  <p class="subtitle">I brought you flowers… but there's something more I want to ask.</p>
+  <div class="bouquet" aria-label="A bouquet of flowers">
+    <div class="stem" style="left:calc(50% - 27px);transform:rotate(-18deg)"></div>
+    <div class="stem" style="left:50%;transform:rotate(0deg)"></div>
+    <div class="stem" style="left:calc(50% + 25px);transform:rotate(18deg)"></div>
+    <div class="wrap"></div>
+    <div class="flower f1">🌷</div><div class="flower f2">🌹</div><div class="flower f3">🌷</div>
+    <div class="ribbon">🎀</div>
+  </div>
+  <p class="message">
+    <span class="name">Shijith</span>, you make my ordinary days feel special.
+    Thank you for being my person, my comfort, and my favourite reason to smile.
+    If I had to choose all over again, I would still choose you.
+  </p>
+  <h2 style="font-size:clamp(23px,5vw,30px);color:#bd4b6b;margin:18px 0 8px">Will you keep choosing me, today and always? 💗</h2>
+  <div class="buttons">
+    <button class="yes" onclick="sayYes()">YES, ALWAYS 💞</button>
+    <button class="later" onclick="sayYes()">Of course, silly! 🥹</button>
+  </div>
+  <div id="answer">Yayyy! 🥰 Here's to us, our little adventures, and a lifetime of choosing each other. I love you, Shijith! 💗🌷</div>
+  <div class="small">Made with all my love ♡</div>
+</section>
+</main>
+<script>
+function sayYes(){
+  document.getElementById('answer').style.display='block';
+  for(let i=0;i<24;i++){
+    const p=document.createElement('span');p.className='petal';
+    p.textContent=['🌸','💗','🌷','💕'][Math.floor(Math.random()*4)];
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=(3+Math.random()*4)+'s';
+    p.style.fontSize=(16+Math.random()*18)+'px';
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),7500);
+  }
+}
+for(let i=0;i<12;i++){
+ const p=document.createElement('span');p.className='petal';
+ p.textContent=['🌸','♡','🌷'][i%3];p.style.left=(i*9)+'vw';
+ p.style.animationDuration=(7+i%5)+'s';p.style.animationDelay=(-i*.8)+'s';
+ p.style.fontSize=(14+i%3*5)+'px';document.body.appendChild(p);
+}
+</script>
+</body>
+</html>
